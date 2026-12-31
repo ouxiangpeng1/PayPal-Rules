@@ -1,0 +1,10 @@
+# PayPal UK | Mihomo domain rules
+# Shared PayPal domains also match other regions.
+payload:
+  # UK entry, account and checkout
+  - "+.paypal.co.uk"
+  - "+.paypal.com"
+  # Checkout assets
+  - "+.paypalobjects.com"
+  # Personal payment links
+  - "+.paypal.me"
