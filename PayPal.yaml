@@ -1,12 +1,14 @@
-# PayPal UK | Mihomo domain rules
+# PayPal UK | Mihomo rules (behavior: classical, format: yaml)
 # Shared PayPal domains also match other regions.
 payload:
   # UK entry, account and checkout
-  - "+.paypal.co.uk"
-  - "+.paypal.com"
+  - DOMAIN-SUFFIX,paypal.co.uk
+  - DOMAIN-SUFFIX,paypal.com
   # Checkout assets
-  - "+.paypalobjects.com"
+  - DOMAIN-SUFFIX,paypalobjects.com
   # Personal payment links
-  - "+.paypal.me"
+  - DOMAIN-SUFFIX,paypal.me
   # Also listed by Rabbit-Spec/Surge (Rules/PayPal.list)
-  - "+.paypal-mktg.com"
+  - DOMAIN-SUFFIX,paypal-mktg.com
+  # Broad fallback, including unrelated names containing paypal
+  - DOMAIN-KEYWORD,paypal
