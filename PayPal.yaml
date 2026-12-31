@@ -8,3 +8,5 @@ payload:
   - "+.paypalobjects.com"
   # Personal payment links
   - "+.paypal.me"
+  # Also listed by Rabbit-Spec/Surge (Rules/PayPal.list)
+  - "+.paypal-mktg.com"
