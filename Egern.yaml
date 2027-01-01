@@ -1,0 +1,10 @@
+# PayPal UK | Egern
+domain_suffix_set:
+  - paypal.co.uk
+  - paypal.com
+  - paypalobjects.com
+  - paypal.me
+  - paypal-mktg.com
+# Also matches unrelated domain names containing paypal.
+domain_keyword_set:
+  - paypal
